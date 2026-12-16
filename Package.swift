@@ -2,7 +2,7 @@
 // GENERATED — do not edit by hand.
 // Source of truth: BoundaryML/baml @ baml_language/sdks/swift/mirror/Package.swift
 // Mirrored by the release pipeline (assemble-swift-sdk-mirror).
-// Built from BoundaryML/baml @ 817ba19e599c2865300781cab05a028acd726ee8 (version 0.28.1-nightly.20261214.b).
+// Built from BoundaryML/baml @ b75f56641a136d2c243c405be279d3ab0c369c57 (version 0.28.1-nightly.20261215.a).
 import PackageDescription
 
 let package = Package(
@@ -20,8 +20,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BamlBridgeFFI",
-            url: "https://github.com/BoundaryML/baml/releases/download/baml-language-0.28.1-nightly.20261214.b/BamlBridgeFFI-0.28.1-nightly.20261214.b.xcframework.zip",
-            checksum: "79397f1bbe6d5e1fa0685a26b32962e44686051d2891d75c1c33ff0c7e567539"
+            url: "https://github.com/BoundaryML/baml/releases/download/baml-language-0.28.1-nightly.20261215.a/BamlBridgeFFI-0.28.1-nightly.20261215.a.xcframework.zip",
+            checksum: "8a2c6523736202ab96dbba7a859bb19abd863f70b7df8239edf6b1922ec837c4"
         ),
         .target(
             name: "BamlBridge",
